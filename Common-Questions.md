@@ -8,6 +8,7 @@ These are some topics that anyone could work on. Feel free to add to this list. 
 
 ***
 
+* Why can I edit any wiki without permissions?
 * How do I add data to my Tiddlywiki?
 * How do I tag my tiddlers?
 * How do I change the title of my tiddlywiki?
