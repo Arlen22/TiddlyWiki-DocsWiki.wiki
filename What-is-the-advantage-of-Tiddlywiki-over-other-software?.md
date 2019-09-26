@@ -37,7 +37,7 @@ So I continued searching for The Notetaking Software, then **I found TiddlyWiki*
 
 For a **better understanding of what is the real power of TiddlyWiki**, please read [Joe Armstrong: My Eureka Moment with the TiddlyWiki](https://joearms.github.io/#2019-01-08%20My%20Eureka%20Moment%20with%20the%20TiddlyWiki) then have a look at these examples:
 
-* [Badass design by h0p3](https://philosopher.life/)
+* [Excellent design by h0p3](https://philosopher.life/)
 * [Managing D&D and similar table top games](https://groups.google.com/d/msg/tiddlywiki/18jQ5gy0L-k/36KirLjSCQAJ) (just download and open the HTML file - it's the entire wiki itself, all in one)
 * [Include videos, images, music, etc. in to your wikis with RichLinks plugin](http://richlinks.tiddlyspot.com/) (see Demos tab)
 * [TiddlyMap for mindmaps](http://tiddlymap.org/)
