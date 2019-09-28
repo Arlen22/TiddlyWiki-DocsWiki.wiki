@@ -4,13 +4,14 @@
 ✔ Brackets with git extension  
 ✔ fork https://github.com/Jermolene/TiddlyWiki5
 * create a new subdirectory in the `plugins` directory:    
-I have chosen the name **MWE**, an abbreviation of minimal working example, for this guide.  
+I have chosen the name **mwe**, an abbreviation of minimal working example, for this guide.  
 [[❓ Image explaining the meaning of the directory name]]  
 * create a new subdirectory in the new directory with the plugin name: `helloworld`    
 * create new files in the latter:  
 `plugin.info`  
 `readme.tid`  
-`hello.tid`
+`hello.tid`  
+`hello.js`
 * edit `readme.tid`:     
 ```
 This example plugin creates a new tab "hello" within this plugin description and outputs the string "Hello, World!".
@@ -20,7 +21,7 @@ This example plugin creates a new tab "hello" within this plugin description and
 {
 	"title": "$:/plugins/MWE/helloworld",
 	"description": "'Hello, World!' plugin",
-	"author": "%your_name%",
+	"author": "MWE",
 	"core-version": ">=5.1.21",
 	"list": "readme hello"
 }
@@ -28,7 +29,7 @@ This example plugin creates a new tab "hello" within this plugin description and
 * edit hello.js:
 ```
 /*\
-title: $:/plugins/MWE/helloworld/hello.js
+title: $:/plugins/mwe/helloworld/hello.js
 type: application/javascript
 module-type: ?? startup
 
@@ -40,6 +41,26 @@ A minimal working example of a TiddlyWiki plugin.
 })();
    
 ``` 
+* create a new subdirectory `mwe` in the `editions` directory
+* create a new file `tiddlywiki.info`in the new directory 
+```
+{
+	"description": "MWE edition",
+	"plugins": [
+		"mwe/helloworld" 
+        ],
+	"themes": [
+		"tiddlywiki/vanilla",
+		"tiddlywiki/snowwhite"
+	],
+	"build": {
+		"index": [
+			"--rendertiddler","$:/core/save/all","mwe.html","text/plain"
+                         ]
+                 }
+}
+```
+* create a new subdirectory `output` in the new directory
 
 
 
