@@ -37,3 +37,8 @@ These are some topics that anyone could work on. Feel free to add to this list. 
 * What is NodeJS Tiddlywiki?
 * What is TiddlyServer?
 * What is Bob Wiki?
+
+***
+
+* [[How to develop a plugin? Guide to one of many alternatives.]]
+* How to publish a plugin? 
