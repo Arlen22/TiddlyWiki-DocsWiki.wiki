@@ -4,6 +4,11 @@
 ✔ Brackets with git extension  
 ✔ fork https://github.com/Jermolene/TiddlyWiki5
 * create a new subdirectory in the plugins directory:  
+* create new files  
+`plugin.info`  
+`readme.tid`  
+`helloWorld.js`
+
 
 
 
