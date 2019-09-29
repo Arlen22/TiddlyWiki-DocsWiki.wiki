@@ -5,8 +5,7 @@
 ✔ fork https://github.com/Jermolene/TiddlyWiki5
 * create a new subdirectory in the `plugins` directory:    
 I have chosen the name **mwe**, an abbreviation of minimal working example, for this guide.  
-![See the meaning of this directory name](https://github.com/CarpeDiemKopi/images/blob/master/images/28-09-_2019_19-20-23.png)
-[See the meaning of this directory name](https://github.com/CarpeDiemKopi/images/blob/master/images/28-09-_2019_19-20-23.png)
+![](https://github.com/CarpeDiemKopi/images/blob/master/images/28-09-_2019_19-20-23.png)
 * create a new subdirectory in the new directory with the plugin name: `helloworld`    
 * create new files in the latter:  
 `plugin.info`  
