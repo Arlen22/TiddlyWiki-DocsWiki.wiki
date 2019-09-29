@@ -42,3 +42,7 @@ These are some topics that anyone could work on. Feel free to add to this list. 
 
 * [[How to develop a plugin? Guide to one of many alternatives.]]
 * How to publish a plugin? 
+
+***
+
+* [[How to link to an individual tiddler in a TiddlyWiki website?]]
