@@ -1,8 +1,8 @@
-see [[PermaLinks |https://tiddlywiki.com/static/PermaLinks.html]]
+Theory: [[PermaLinks |https://tiddlywiki.com/static/PermaLinks.html]]
 
 **A short guide:**
 
-In a tiddler click [1] then [2]: 
+In a tiddler (here with the title: "WidgetMessage: tm-edit-tiddler" click [1] then [2]: 
 
 ![](https://github.com/CarpeDiemKopi/images/blob/master/images/29-09-_2019_20-18-13.png)
 
