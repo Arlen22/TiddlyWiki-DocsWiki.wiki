@@ -6,7 +6,7 @@
 * create a new subdirectory in the `plugins` directory:    
 I have chosen the name **mwe**, an abbreviation of minimal working example, for this guide.  
 ![](https://github.com/CarpeDiemKopi/images/blob/master/images/28-09-_2019_19-20-23.png)   
-❓ still to be exchanged still to be exchanged
+   ❓ still to be exchanged ❓
 * create a new subdirectory in the new directory with the plugin name: `helloworld`    
 * create new files in the latter:  
 `plugin.info`  
