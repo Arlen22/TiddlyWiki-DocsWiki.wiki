@@ -1,10 +1,13 @@
+A minimal working example (MWE) plugin to illustrate essential TiddlyWiki techniques in solving the following task: 
+The JavaScript macro `hello` creates a string "Hello, World!". This JS macro is called in a tiddler from the markdown/ macro programming language WikiText by clicking a button and it appears "Hello, World!" in the tiddler.  
+
 * To set up a development environment, follow this YouTube playlist:   
 [How to work with a TiddlyWiki development environment](https://www.youtube.com/playlist?list=PLuiC_HFhI4OxtThoQf92ws875R9zgNGSd) from Mario Pietsch, January 2018  
 **Short summary**:  
 ✔ Brackets with git extension  
 ✔ fork https://github.com/Jermolene/TiddlyWiki5
 * create a new subdirectory in the `plugins` directory:    
-I have chosen the name **mwe**, an abbreviation of minimal working example, for this guide.  
+I have chosen the name **mwe** for this guide.  
 ![](https://github.com/CarpeDiemKopi/images/blob/master/images/28-09-_2019_19-20-23.png)   
    ❓ still to be exchanged ❓
 * create a new subdirectory in the new directory with the plugin name: `helloworld`    
