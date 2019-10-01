@@ -2,9 +2,9 @@
 
 These are some topics that anyone could work on. Feel free to add to this list. Or create a new page with one of these titles. If you don't know how to link to it from here, someone else will take care of that part. Have fun. This page will probably evolve into a sort of FAQ page eventually where the questions most asked on the Google Group can be answered. 
 
-* What is a tiddlywiki?
+* What is a TiddlyWiki?
 * [[What is the advantage of Tiddlywiki over other software?]]
-* Where can I download a tiddlywiki?
+* Where can I download a TiddlyWiki?
 * How many Tiddlywikis can I have at the same time?
 
 ***
