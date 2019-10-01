@@ -18,5 +18,5 @@ displays user interface by rendering the tiddler `$:/core/ui/PageTemplate`
  
 * [Translation Mechanism](https://tiddlywiki.com/static/TranslationMechanism.html)  
  
-* [Upgrade Mechanism](https://tiddlywiki.com/#Mechanism)  
+* [Upgrade Mechanism](https://tiddlywiki.com/static/UpgradeMechanism.html)  
 performs an upgrade from an old Tiddlywiki HTML file through `upgrade.html` (TiddlyWiki latest release)  
