@@ -9,7 +9,7 @@ It is an HTML file and is called in a browser.  ****
 
 > Of course, TiddlyWiki can also be used as a "platform for complex applications", and that's where knowledge of macros, filters, widgets, themes, etc., comes in handy and really shows off the power of TiddlyWiki.  Sure, to really "get under the hood" and tinker, there is a bit of a learning curve.  Fortunately, however, you don't need to learn it all at once just to make a few customizations and apply a few macros and filters here and there.
 
-_Both quotations come from Erick Shulman and can be read here: [TiddlyWiki Google Groups post](https://groups.google.com/d/msg/tiddlywiki/8ci-cTQl_OA/P69pdGbraUoJ) May 2015_
+_Both quotations come from Eric Shulman and can be read here: [TiddlyWiki Google Groups post](https://groups.google.com/d/msg/tiddlywiki/8ci-cTQl_OA/P69pdGbraUoJ) May 2015_
   
   
 .  
