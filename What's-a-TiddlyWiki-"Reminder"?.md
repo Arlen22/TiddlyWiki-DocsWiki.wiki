@@ -6,4 +6,5 @@ See section **Addin custom-made tiddlers to the user interface** of [https://tid
 
 
 ToDo: 
+? insert image with example of a reminder  
 ? reference in category features 
