@@ -12,14 +12,14 @@ These are some topics that anyone could work on. Feel free to add to this list. 
 * Why can I edit any wiki without permissions?
 * How do I add data to my Tiddlywiki?
 * How do I tag my tiddlers?
-* How do I change the title of my tiddlywiki?
+* How do I change the title of my TiddlyWiki?
 * How do I add images to my Tiddlywiki?
 * How do I add videos to my Tiddlywiki?
 
 ***
 
 * How do I list all tiddlers carrying a tag?
-* How do I customise the look and feel of my Tiddlywiki?
+* How do I customize the look and feel of my Tiddlywiki?
 
 ***
 
@@ -47,3 +47,4 @@ These are some topics that anyone could work on. Feel free to add to this list. 
 
 * [[How to link to an individual tiddler in a TiddlyWiki website?]]
 * [[What's a TiddlyWiki "Reminder"?]] 
+* [[How to create a new button?]]
