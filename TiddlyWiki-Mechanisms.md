@@ -1,7 +1,7 @@
 * [Boot Mechanism](https://tiddlywiki.com/dev/#BootMechanism)  
    
 * [Startup Mechanism](https://tiddlywiki.com/dev/#StartupMechanism)  
-  
+**$:/core/modules/startup.js** &nbsp; module-type: `startup`   
 * [Info Mechanism](https://tiddlywiki.com/static/InfoMechanism.html)  
   
 * [Encryption Mechanism](https://tiddlywiki.com/dev/#EncryptionMechanism)  
@@ -15,7 +15,7 @@
 * [Fake DOM Mechanism](https://tiddlywiki.com/dev/#FakedomMechanism)  
   
 * [Tags and Filter Mechanism](https://tiddlywiki.com/dev/#Tags%20and%20Filter%20Mechanism)  
-**$:/core/modules/filters.js** module-type: wikimethod  
+**$:/core/modules/filters.js** nbsp; module-type: `wikimethod`  
 a (&&) pipeline of single filter operators works on $tw.tiddler ??  
 * [Parsing Mechanism](https://tiddlywiki.com/dev/#ParsingMechanism)  
   
