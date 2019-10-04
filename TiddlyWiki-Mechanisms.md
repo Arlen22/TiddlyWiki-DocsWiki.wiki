@@ -15,6 +15,7 @@
 * [Fake DOM Mechanism](https://tiddlywiki.com/dev/#FakedomMechanism)  
   
 * [Tags and Filter Mechanism](https://tiddlywiki.com/dev/#Tags%20and%20Filter%20Mechanism)  
+**$:/core/modules/filters.js** module-type: wikimethod  
 a (&&) pipeline of single filter operators works on $tw.tiddler ??  
 * [Parsing Mechanism](https://tiddlywiki.com/dev/#ParsingMechanism)  
   
