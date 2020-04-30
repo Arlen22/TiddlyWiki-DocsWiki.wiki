@@ -1,0 +1,1 @@
+This is a list of all the systems that use syncers and sync adaptors. Basically any online service that saves and loads individual tiddlers instead of the whole HTML file. 
