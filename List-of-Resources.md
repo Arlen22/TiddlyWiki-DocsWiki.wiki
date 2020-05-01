@@ -42,15 +42,14 @@
     switchable themes &amp; a detailed tutorial; can be managed from the sidebar; supports keyboard navigation. </div>
   <div style="">
     <a href="https://kookma.github.io/TW-Trashbin/" rel="" style="" target="" onmousedown="" onclick="">TRASHBIN</a>
-    — When you "delete" Tiddlers they are moved to a Trashbin &amp; can be restored later when required. <br><br>HC
-    Haase’s <a href="https://groups.google.com/d/msg/tiddlywiki/3l4EnXB-t24/oAP1hDlCBwAJ" rel="" style="" target="" onmousedown="" onclick="">compatibility
+    — When you "delete" Tiddlers they are moved to a Trashbin &amp; can be restored later when required. <br>HC Haase’s <a href="https://groups.google.com/d/msg/tiddlywiki/3l4EnXB-t24/oAP1hDlCBwAJ" rel="" style="" target="" onmousedown="" onclick="">compatibility
       mods</a> enable this plugin to work with JD’s &amp; Mal’s version control systems. </div>
   <div style="">
     <a href="https://kookma.github.io/TW-Commander/" rel="" style="" target="" onmousedown="" onclick="">TIDDLER
       COMMANDER</a> — Powerful plugin batch utility. Will bulk add, delete, rename Tiddlers via tag or title; set &amp;
     edit field values; search &amp; replace with preview; activity logging, inspect; save &amp; load filters.
-    <br><br>Auto-integrates with Fibbles’ <a href="https://flibbles.github.io/tw5-relink/" rel="" style="" target="" onmousedown="" onclick="">Relink
-      plugin</a> when it is installed. <br><br>Add Mohammad’s <a href="https://kookma.github.io/TW-Trashbin/" rel="" style="" target="" onmousedown="" onclick="">Trashbin
+    <br>Auto-integrates with Fibbles’ <a href="https://flibbles.github.io/tw5-relink/" rel="" style="" target="" onmousedown="" onclick="">Relink
+      plugin</a> when it is installed. <br>Add Mohammad’s <a href="https://kookma.github.io/TW-Trashbin/" rel="" style="" target="" onmousedown="" onclick="">Trashbin
       plugin</a> for a complete solution. </div>
   <p style="margin:0px 0px 1.2em!important;margin-left:1em;margin-right:1em;font-size:1em"></p>
   <p style="margin:0px 0px 1.2em!important;margin-left:1em;margin-right:1em;font-size:1em"></p>
