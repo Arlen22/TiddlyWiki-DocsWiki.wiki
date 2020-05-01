@@ -51,11 +51,5 @@
     <br>Auto-integrates with Fibbles’ <a href="https://flibbles.github.io/tw5-relink/" rel="" style="" target="" onmousedown="" onclick="">Relink
       plugin</a> when it is installed. <br>Add Mohammad’s <a href="https://kookma.github.io/TW-Trashbin/" rel="" style="" target="" onmousedown="" onclick="">Trashbin
       plugin</a> for a complete solution. </div>
-  <p style="margin:0px 0px 1.2em!important;margin-left:1em;margin-right:1em;font-size:1em"></p>
-  <p style="margin:0px 0px 1.2em!important;margin-left:1em;margin-right:1em;font-size:1em"></p>
-  <p style="margin:0px 0px 1.2em!important;margin-left:1em;margin-right:1em;font-size:1em;font-size:0.8em;text-align:center;font-style:italic">
-    written in <a href="https://tiddlywiki.com/" rel="" style="" target="" onmousedown="" onclick="">TiddlyWiki</a><br>format
-    via <a href="https://www.google.com/url?q=https%3A%2F%2Fmarkdown-here.com%2F&amp;sa=D&amp;sntz=1&amp;usg=AFQjCNEivzGxiwkhFki5rg-t0eqtpfQQIQ" rel="" style="" target="" onmousedown="" onclick="">Markdown
-      Here</a><br>6th November 2019</p>
-  <p style="margin:0px 0px 1.2em!important;margin-left:1em;margin-right:1em;font-size:1em"></p>
+
 </div>
